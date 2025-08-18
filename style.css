@@ -217,22 +217,4 @@ body {
 .footer-2 p:not(.none):hover {
   text-decoration: underline;
   color: white;
-}
- 
- 
-
- 
-
-@media (max-width: 800px) {
-    .card1 {
-        width: 40%;
-    }
-    .img {
-        width: 75%;
-        margin: auto;
-    }
-    .text {
-        margin-left: 0;
-        text-align: center;
-    }
-}
+} 
